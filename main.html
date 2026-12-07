@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pl-PL">
 <head>
@@ -5,29 +6,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Szkolny helpdesk</title>
     <link rel="stylesheet" href="styl.css">
+    <script src="skrypt1.js" defer></script>
 </head>
 <body>
     <header>
         <p>Szkolny helpdesk</p>
     </header>
+
     <main>
         <section id="Ticket_formularz">
-            <p>Tytuł:</p> 
-            <input type="text" id="Ticket_tytul"><br>
+            <p>Tytuł:</p>
+            <input type="text" id="Ticket_tytul">
+
             <hr>
-            <p>Opis:</p> 
-            <input type="text" id="Ticket_opis"><br>
+
+            <p>Opis:</p>
+            <textarea id="Ticket_opis"></textarea>
+
             <hr>
+
             <p>Priorytet:</p>
             <select id="Wybor_priorytet">
-                <option id="wysoki">Wysoki</option>
-                <option id="sredni">Średni</option>
-                <option id="niski">Niski</option>
+                <option value="Wysoki">Wysoki</option>
+                <option value="Średni" selected>Średni</option>
+                <option value="Niski">Niski</option>
             </select>
-            <button id="Zatiwerdz">Zatwierdź zgłoszenie</button>
+
+            <button onclick="dodajZgloszenie()">Zatwierdź zgłoszenie</button>
         </section>
+
         <section id="Ticket_lista">
             <p>Lista zgłoszeń</p>
+
             <table id="tabela">
                 <tr>
                     <th>ID</th>
