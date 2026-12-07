@@ -84,3 +84,13 @@ table
     text-align: center;
     margin: auto;
 }
+textarea
+{
+    width: 300px;
+    height: 40px;
+    font-size: 18px;
+    display: block;
+    margin: 10px auto;
+    background-color: #22212F;
+    color: white;
+}
