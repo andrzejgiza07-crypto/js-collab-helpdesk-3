@@ -1,0 +1,25 @@
+body
+{
+    background-color: #0A1A1E;
+}
+header 
+{
+    width: 100%;
+    height: 20%;
+    border-radius: 20px;
+}
+main
+{
+    width: 100%;
+    height: 80%;
+}
+#Ticket_formularz
+{
+    width: 30%;
+    height: 100%;
+}
+#Ticket_lista
+{
+    width: 70%;
+    height: 100%;
+}
