@@ -11,9 +11,10 @@ header
 }
 main
 {
-    width: 100%;
+    width: 99%;
     height: 80%;
     color: wheat;
+    display: flex;
 }
 #Ticket_formularz
 {
@@ -24,6 +25,8 @@ main
 {
     width: 60%;
     height: 100%;
+    float: right;
+    justify-content: center;
 }
 p
 {
@@ -34,6 +37,7 @@ p
 section 
 {
     text-align: center;
+    border-color: black;
 }
 select 
 {
@@ -72,4 +76,11 @@ button
     background-color: #22212F;
     text-align: center;
     color: white;
+}
+table
+{
+    background-color: #312F39;
+    width: 100%;
+    text-align: center;
+    margin: auto;
 }
